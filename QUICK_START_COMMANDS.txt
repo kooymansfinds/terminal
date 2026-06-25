@@ -1,0 +1,70 @@
+WINDOWS 11 - QUICK START COMMANDS
+==================================
+
+Copy and paste each command one at a time into Command Prompt or PowerShell
+
+--- VERIFY INSTALLATIONS ---
+
+git --version
+node --version
+npm --version
+bun --version
+gh --version
+
+--- AUTHENTICATE WITH GITHUB ---
+
+gh auth login
+
+--- CLONE YOUR REPOSITORY ---
+
+cd Desktop
+git clone https://github.com/kooymansfinds/opencode.git
+cd opencode
+
+--- INSTALL DEPENDENCIES ---
+
+bun install
+
+--- OPEN IN VSCODE ---
+
+code .
+
+--- MAKE YOUR FIRST COMMIT ---
+
+git status
+git add .
+git commit -m "Initial setup on Windows 11"
+git push origin dev
+
+--- USEFUL GIT COMMANDS ---
+
+# See status
+git status
+
+# Create new branch
+git checkout -b feature/your-feature-name
+
+# Switch branches
+git checkout main
+
+# Pull latest changes
+git pull
+
+# Push your changes
+git push
+
+--- VSCODE SHORTCUTS ---
+
+Ctrl + ` = Open terminal inside VSCode
+Ctrl + / = Comment/uncomment code
+Ctrl + S = Save file
+Ctrl + Shift + P = Command palette
+Ctrl + P = Quick file search
+
+--- INSTALL COPILOT ---
+
+1. Open VSCode
+2. Click Extensions (left sidebar)
+3. Search: "GitHub Copilot"
+4. Click Install
+5. Sign in with your GitHub account
